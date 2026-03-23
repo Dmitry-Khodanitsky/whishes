@@ -17,7 +17,7 @@ export default antfu(
   {
     files: ['**/*.ts', '**/*.tsx'],
     rules: {
-      'react/no-unknown-property': ['error', { ignore: ['css'] }],
+      'react-dom/no-unknown-property': ['error', { ignore: ['css'] }],
       // правила нейминга
       'ts/naming-convention': [
         'error',
